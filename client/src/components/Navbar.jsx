@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 
 function Navbar() {
@@ -25,13 +24,7 @@ function Navbar() {
             flexWrap: "wrap",
             gap: "15px"
         }}>
-            <h2 style={{
-                color: "#5148d9",
-                margin: 0,
-                fontSize: "28px"
-            }}>
-                BlogCraft
-            </h2>
+            <h2 style={{ color: "#5148d9", margin: 0 }}>BlogCraft</h2>
 
             <div style={{
                 display: "flex",
@@ -40,20 +33,15 @@ function Navbar() {
                 flexWrap: "wrap"
             }}>
                 <a href="/" style={linkStyle}>Home</a>
-                <a href="#categories" style={linkStyle}>Explore</a>
-                <a href="#latest" style={linkStyle}>Blogs</a>
-
-                <button style={{
-                    padding: "11px 22px",
+                <a href="/#categories" style={linkStyle}>Explore</a>
+                <a href="/#latest" style={linkStyle}>Blogs</a>
+                <a href="/login" style={{
+                    ...linkStyle,
                     background: "#5148d9",
                     color: "white",
-                    border: "none",
-                    borderRadius: "8px",
-                    fontWeight: "bold",
-                    cursor: "pointer"
-                }}>
-                    Login
-                </button>
+                    padding: "11px 22px",
+                    borderRadius: "8px"
+                }}>Login</a>
 
                 <span style={{
                     fontSize: "12px",

@@ -1,4 +1,3 @@
-
 # BlogCraft Project Brief
 
 Blog Topic: Technology, programming and educational articles.
